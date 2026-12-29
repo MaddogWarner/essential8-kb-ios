@@ -34,7 +34,8 @@ struct Essential_8_Knowledge_BaseTests {
     @Test func aboutAndPrivacyCopyMatchesAppScope() throws {
         #expect(AppInformation.aboutDescription.contains("administrators"))
         #expect(AppInformation.aboutDescription.contains("quick reference"))
-        #expect(AppInformation.privacyPolicy.contains("does not collect"))
+        #expect(AppInformation.privacyPolicy.contains("no accounts, no analytics"))
+        #expect(AppInformation.privacyPolicy.contains("stored only on your device"))
         #expect(AppInformation.privacyPolicy.contains("microphone"))
         #expect(AppInformation.privacyPolicy.contains("camera"))
         #expect(AppInformation.privacyPolicy.contains("location services"))

@@ -124,7 +124,7 @@ final class Essential_8_Knowledge_BaseUITests: XCTestCase {
         scrollTo(essentialEightReference, in: app)
         scrollTo(app.staticTexts["ASD Information Security Manual"], in: app)
         scrollToTop(app)
-        scrollUntilExists(anyElement(containing: "does not collect", in: app), in: app)
+        scrollUntilExists(anyElement(containing: "stored only on your device", in: app), in: app)
 
         app.buttons["Done"].tap()
         XCTAssertTrue(app.navigationBars["Essential 8 Knowledge Base"].waitForExistence(timeout: 5))
